@@ -1,27 +1,96 @@
-# Winshot 1.8.0
+# Winshot 1.8.0 · Screenshots for Windows
 
-**Windows용 화면 캡처 · 녹화 · 영상 편집기**
+**[Download for Windows x64 · 설치 파일](https://github.com/aidopro/Winshot/releases/download/v1.8.0/Winshot-Setup-1.8.0-win-x64.exe)**  ·  [Discord](https://discord.gg/36QhcUer3P)  ·  [Release notes](https://github.com/aidopro/Winshot-Releases/releases/tag/v1.8.0)  ·  [사용 안내](사용안내.txt)
 
-설명 영상을 녹화하면 클릭한 위치를 따라 화면이 확대됩니다. 녹화와 OBS 송출 중에는 스크롤하는 문서에서 인식한 번호만 모자이크할 수 있습니다. 녹화 후에는 스튜디오에서 줌 구간과 배경, 자막, 웹캠 위치를 조정합니다. 편집과 문자 인식은 PC에서 처리합니다.
+**Capture part of your screen and keep it in view.** Press `Ctrl + Shift + X`, drag around a table or a reference image, then press `F` to pin it above your other windows. You can also capture a window, a full screen or a scrolling page, mark it up and copy text with OCR.
 
+**윈도우에서 필요한 부분을 캡처하고 다른 창 위에 띄워 두세요.** 일정표를 캡처한 다음 `F`를 누르면 메모나 엑셀로 전환해도 일정표가 그대로 보입니다. 긴 웹페이지와 가로로 넓은 표는 스크롤하며 한 장으로 만들 수 있습니다.
 
-## 다운로드
+![Winshot captures a region, pins the itinerary above a notes window, resizes it and opens the screenshot editor](docs/capture-pin.gif)
 
-- 실행 파일: **Winshot-1.8.0-win-x64.zip** — [v1.8.0 다운로드](https://github.com/aidopro/Winshot-Releases/releases/download/v1.8.0/Winshot-1.8.0-win-x64.zip) (Windows 11 x64)
-- 데모 영상: **Winshot-LiveMosaic-1.8.mp4** — [v1.8.0 다운로드](https://github.com/aidopro/Winshot-Releases/releases/download/v1.8.0/Winshot-LiveMosaic-1.8.mp4)
-- 전체 릴리스: [v1.8.0](https://github.com/aidopro/Winshot-Releases/releases/tag/v1.8.0)
-- ZIP SHA-256: `5C8A636CB78CDA6695D2D528FDD34B0C531902E15E87E5ACDB8E81476DE793D3`
+**[Screenshot & PIN · 22.4s](https://github.com/user-attachments/assets/a2cdfca9-cd3e-4eb6-bf68-d74bf0ffc1fa)**  ·  [All-in-one tour · 48.5s](https://github.com/user-attachments/assets/66dcb913-a768-4a7b-a566-a782f6a17253)  ·  [Watch on GitHub · 영상 재생](https://github.com/aidopro/Winshot/releases/tag/v1.8.0)
 
-**[Windows x64 실행 패키지](https://github.com/aidopro/Winshot-Releases/releases/tag/v1.8.0)** · [실시간 모자이크 예시](https://github.com/aidopro/Winshot-Releases/releases/download/v1.8.0/Winshot-LiveMosaic-1.8.mp4) · [사용 안내](사용안내.txt) · [기능 비교](기능비교.md)
+*These demos use sample data, Winshot output and animated pointer movements. 예시 화면과 Winshot의 실제 처리 결과에 포인터 동작을 더했습니다.*
 
-![Winshot Studio의 자동 줌 편집과 타임라인](docs/studio-zoom.png)
+## Pin a screenshot · 다른 창 위에 핀 고정
 
-## 처음 실행하기
+| While the screenshot is pinned | 핀 사용법 |
+| --- | --- |
+| Drag to move | 원하는 위치로 끌어 옮깁니다. |
+| Mouse wheel | 휠로 확대하거나 축소합니다. |
+| `Ctrl` + wheel | 핀의 투명도를 25~100% 사이에서 조절합니다. |
+| Double-click | 핀을 편집기에서 다시 열어 표시를 추가합니다. |
+| `Ctrl + C` / `Ctrl + S` | 고정한 이미지를 복사하거나 파일로 저장합니다. |
+| `Esc` | 선택한 핀을 닫습니다. |
+
+## Capture modes · 화면 캡처
+
+| Capture | 기본 단축키와 사용법 |
+| --- | --- |
+| Region · 영역 | `Ctrl + Shift + X`를 누르고 드래그합니다. 선택한 뒤 `Space`를 누른 채 끌면 영역이 이동합니다. |
+| Window · 창 | 첫 화면에서 **창 선택**을 누르고 원하는 창을 클릭합니다. 영역을 그리기 전 `Tab`으로도 전환합니다. |
+| Full screen · 전체 화면 | `Ctrl + Alt + F`로 연결한 모니터의 화면 전체를 선택합니다. |
+| Last region · 직전 영역 | 영역 캡처를 시작하고 드래그하기 전에 `R`을 누릅니다. |
+| Quick copy · 빠른 복사 | `Ctrl + Alt + S`로 선택한 영역을 곧바로 클립보드에 복사합니다. |
+| Timer · 지연 캡처 | 설정에서 3초, 5초, 10초, 30초 중 하나를 선택하고 메뉴나 팝업을 엽니다. |
+| History · 최근 기록 | `Ctrl + Alt + H`로 복사·저장·고정한 이미지를 다시 엽니다. 기록을 켜면 실행 중 최대 12개가 메모리에 남습니다. |
+
+> `F` selects the full screen **before** you draw a region and pins the shot **after** you select one. 영역 선택 전에는 전체 화면, 선택 후에는 핀 고정입니다.
+
+## Scrolling capture · 세로와 가로 스크롤 캡처
+
+Choose **Scroll capture** and select the content. Scroll down a long page or right across a wide table, leaving some overlap. Click **Finish** to open the stitched screenshot.
+
+![Vertical capture of a long page followed by horizontal capture of a wide itinerary](docs/scroll-capture.gif)
+
+**스크롤 캡처**에서 본문 영역을 지정하고 화면의 절반 이하씩 천천히 움직이세요. 방향은 자동으로 판별하며, 시작 전에 세로 또는 가로로 지정할 수도 있습니다. 장수와 길이를 확인하고 **완료** 또는 `Ctrl + Alt + End`를 누르세요. 반복 무늬가 많거나 내용이 계속 바뀌는 곳은 이어진 부분을 확인하세요.
+
+## Screenshot editor · 캡처와 주석 편집
+
+| Select a region · 영역 지정 | Mark it up · 설명 추가 |
+| --- | --- |
+| ![Selected part of the itinerary and Winshot capture toolbar](docs/region-capture-en.png) | ![Winshot editor with an arrow, a highlight, a number, a text label and a check mark](docs/screenshot-editor-en.png) |
+
+| Tool | 선택한 이미지에서 할 수 있는 일 |
+| --- | --- |
+| Draw & annotate | `P` 펜, `L` 직선, `A` 화살표, `R` 사각형, `O` 타원, `M` 형광펜, `T` 텍스트, `N` 순서 번호, `G` 기호 스탬프 |
+| Spotlight & magnify | `H`로 특정 부분만 강조하고 `J`로 세부를 확대합니다. |
+| Color picker & pixel ruler | `I`로 색상 코드를 복사하고 `U`로 두 점 사이 거리를 픽셀 단위로 잽니다. |
+| OCR & QR | `Ctrl + T`로 이미지 속 글자를 추출하고 수정합니다. `Ctrl + Q`로 QR 코드를 읽습니다. 화면에서 바로 글자를 뽑으려면 `Ctrl + Alt + T`를 누릅니다. |
+| AI cutout | `Ctrl + Shift + B`로 배경을 지우고 브러시로 가장자리를 다듬습니다. |
+| Privacy | `Ctrl + M`으로 전화번호, 주소, 얼굴 등 가릴 항목을 고릅니다. `B`로 직접 모자이크하거나 `K`로 불투명하게 가립니다. **자동 인식은 누락될 수 있으니 공유 전에 직접 확인하세요.** |
+| Crop, adjust & frame | `C`로 다시 자르고 `Ctrl + J`로 밝기·대비·선명도를 조정합니다. 배경 30종, 여백, 모서리, 그림자, 창 제목 표시줄을 적용할 수 있습니다. |
+| Edit & export | `S`로 주석을 골라 이동·수정하고 `E`로 별도 편집기에 엽니다. `Enter`로 복사하거나 `Ctrl + S`로 PNG, JPEG, BMP, TIFF를 저장합니다. |
+
+Screenshot editing and OCR run on your PC. OCR needs the corresponding Windows language pack. Optional web translation sends the text you confirm to Google Translate.
+
+캡처 편집과 문자 인식은 PC 안에서 처리합니다. 웹 번역을 선택해 확인하면 텍스트가 외부로 전송됩니다. [자세한 단축키와 도구 안내](사용안내.txt) · [기능별 사용 예시](기능비교.md)
+
+## 통합 설치판과 경량 ZIP
+
+- [**Windows x64 통합 설치판**](https://github.com/aidopro/Winshot/releases/download/v1.8.0/Winshot-Setup-1.8.0-win-x64.exe)은 .NET 8 Desktop Runtime, FFmpeg, FFprobe를 포함합니다. 설치한 뒤 Winshot을 열고 **영역 캡처**를 누르세요. [설치 파일 검증값과 배포 안내](https://github.com/aidopro/Winshot/releases/tag/v1.8.0)
+- [**경량 ZIP**](https://github.com/aidopro/Winshot-Releases/releases/download/v1.8.0/Winshot-1.8.0-win-x64.zip)은 .NET과 영상 도구를 따로 준비할 때 사용하세요. [이 저장소의 릴리스](https://github.com/aidopro/Winshot-Releases/releases/tag/v1.8.0)
+- ZIP SHA-256은 `5C8A636CB78CDA6695D2D528FDD34B0C531902E15E87E5ACDB8E81476DE793D3`입니다.
+
+<details>
+<summary>경량 ZIP으로 시작하기</summary>
 
 1. Windows 11 x64에 [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/ko-kr/download/dotnet/8.0)를 설치합니다.
 2. 릴리스의 **Assets**에서 `Winshot-1.8.0-win-x64.zip`을 받아 압축을 모두 풀고 `Winshot.exe`를 실행합니다.
-3. 녹화와 영상 편집에는 [FFmpeg](https://ffmpeg.org/download.html)가 필요합니다. `ffmpeg.exe`와 `ffprobe.exe`가 있는 폴더를 PATH에 추가한 뒤 Winshot을 다시 시작합니다.
-4. 첫 화면에서 **연습하기**를 누르면 여수 일정표 예제로 줌과 구간 편집을 시험할 수 있습니다.
+3. QR 판독, 녹화와 영상 편집에는 [FFmpeg](https://ffmpeg.org/download.html)가 필요합니다. `ffmpeg.exe`와 `ffprobe.exe`가 있는 폴더를 PATH에 추가한 뒤 Winshot을 다시 시작합니다.
+4. 첫 화면에서 **영역 캡처**를 누르고 필요한 부분을 드래그합니다.
+
+</details>
+
+## Screen recording & Winshot Studio · 녹화와 영상 편집
+
+Record a walkthrough with click zoom, pointer effects and keystrokes. Edit the selected range, captions, background and webcam layer in Studio or send the live view to OBS.
+
+`Ctrl + Alt + R`로 녹화 영역을 지정합니다. 클릭한 지점을 확대하고, 키 입력을 표시하거나, 스크롤하는 화면에서 인식한 번호를 모자이크할 수 있습니다. 녹화가 끝나면 Studio에서 구간과 배경, 자막, 웹캠 위치를 조절하세요.
+
+![Winshot Studio의 자동 줌 편집과 타임라인](docs/studio-zoom.png)
+
+[실시간 모자이크 예시](https://github.com/aidopro/Winshot-Releases/releases/download/v1.8.0/Winshot-LiveMosaic-1.8.mp4)
 
 > [!IMPORTANT]
 > 자동 모자이크는 인식하지 못한 정보를 놓칠 수 있습니다. 실제 방송 전에 예시 화면으로 시험 녹화하고 OBS에 원본 화면이 함께 노출되지 않는지 확인하세요.
@@ -139,7 +208,7 @@ MP4 녹화에서 **마우스 포인터**와 **포인터 분리 · 자동 줌**�
 - 영상 손잡이는 클립 길이를, 파란색 막대는 줌의 시점과 길이를 변경합니다. 자석 버튼을 켜면 줌의 양쪽 끝이 주변 클릭과 컷 경계에 맞춰집니다. 파형은 원본 소리 기준입니다.
 - 비정상 종료에 대비해 %LOCALAPPDATA%\Winshot\Recovery에 편집 정보와 원본 경로가 저장됩니다. 시작 화면의 마지막 편집 복구로 다시 열 수 있습니다. 복구본은 정상 종료 시 삭제됩니다.
 
-## 실제 화면
+## Studio와 녹화 설정 화면
 
 ![키스트로크 편집과 소리 파형](docs/studio-keys.png)
 
